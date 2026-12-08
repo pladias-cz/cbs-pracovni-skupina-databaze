@@ -46,7 +46,7 @@ mindmap
       FloraVeg.EU
       Pladias
       evamap.eu
-    zahrady{{{Botanické zahrady}}
+    zahrady{{Botanické zahrady}}
       Florius
 ```
 
