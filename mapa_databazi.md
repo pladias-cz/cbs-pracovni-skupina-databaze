@@ -49,3 +49,30 @@ mindmap
     zahrady{{{Botanické zahrady}}
       Florius
 ```
+
+
+## Katalog databází
+
+| Název | URL |
+|---|---|
+| Pladias | [pladias.cz](https://www.pladias.cz/) |
+| Dalibor | [dalibor.ibot.cas.cz](https://dalib.cz/) |
+| Vratička | [Vratička](https://www.muzeumcb.cz/spolky-a-kluby/jihoceska-pobocka-ceske-botanicke-spolecnosti/nalezova-databaze-vraticka/) |
+| Databáze lesnické typologie | [NLI](https://nli.gov.cz/nase-cinnost/lesnicka-typologie/) |
+| InvaHUB | [invahub.cz](https://www.invahub.cz/) |
+| BACH | URL k doplnění |
+| JACQ | [jacq.org](https://jacq.org/) |
+| Herbman | [herbman.ibot.cas.cz](https://herbman.ibot.cas.cz/) |
+| Specify | [specifysoftware.org](https://www.specifysoftware.org/) |
+| Repozitář pro herbářové skeny | [herbarium.biodiversity.cz](https://herbarium.biodiversity.cz) |
+| Museion | URL k doplnění |
+| Moravoslezané | URL k doplnění |
+| Fytocenologická bibliografie České republiky | [Fytocenologická bibliografie](https://www.sci.muni.cz/botany/tvref/) |
+| IPT Plantbank | [plantbank.gbif.cz](https://plantbank.gbif.cz/) |
+| Repozitář pro obrazová data | URL k doplnění |
+| Repozitář pro genetická data | URL k doplnění |
+| Turboveg | [Turboveg](https://www.synbiosys.alterra.nl/turboveg3/) |
+| FloraVeg.EU | [floraveg.eu](https://floraveg.eu/) |
+| EVA Map | [evamap.eu](https://evamap.eu/) |
+| Florius | [Florius](https://florius.cz/) |
+
