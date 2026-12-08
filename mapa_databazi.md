@@ -3,7 +3,6 @@
 config:
   theme: base
   mindmap:
-    colorBy: depth
   themeVariables:
     git0: '#374151'
     gitBranchLabel0: '#ffffff'
