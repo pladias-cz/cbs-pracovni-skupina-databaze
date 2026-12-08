@@ -39,6 +39,8 @@ mindmap
       IPT Plantbank
     refedata{{referenční data}}
       repozitář pro obrazová data
+      Portál české flóry
+      Botanicka fotogalerie
     genetika{{Genetika}}
       repozitář pro genetická data
     vegetace{{Vegetace}}
@@ -70,6 +72,8 @@ mindmap
 | Fytocenologická bibliografie České republiky | [Fytocenologická bibliografie](https://www.sci.muni.cz/botany/tvref/) |
 | IPT Plantbank | [plantbank.gbif.cz](https://plantbank.gbif.cz/) |
 | Repozitář pro obrazová data | URL k doplnění |
+| Portál české flóry | [flora.upol.cz](http://www.flora.upol.cz) |
+| Botanická fotogalerie | [botanickafotogalerie.cz](https://www.botanickafotogalerie.cz) |
 | Repozitář pro genetická data | URL k doplnění |
 | Turboveg | [Turboveg](https://www.synbiosys.alterra.nl/turboveg3/) |
 | FloraVeg.EU | [floraveg.eu](https://floraveg.eu/) |
